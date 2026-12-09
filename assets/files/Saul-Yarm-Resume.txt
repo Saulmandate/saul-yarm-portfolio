@@ -1,0 +1,81 @@
+Saul Yarm
+Senior Product Designer | AI-native UX and AI Builder | Cybersecurity SaaS and GenAI
+Tel Aviv, Israel
++972 54 724 0433
+sauljyarm@gmail.com
+https://www.linkedin.com/in/saul-yarm-1bba2984
+https://saulyarm.com
+
+SUMMARY
+AI-native Senior Product Designer and AI builder with 10+ years of multi-disciplinary design experience, specialising in B2B cybersecurity platforms that turn complex data into clear decisions.
+Sole designer who took Atmosec from MVP to acquisition by Check Point, then led Harmony SaaS and GenAI Protect design inside Check Point's Infinity Portal.
+Strong in information architecture, design systems and close collaboration with PMs, R&D and executives.
+Designs AI-native products and builds with AI daily (Claude, Cursor, Lovable), prototyping and shipping in code.
+
+CORE SKILLS
+AI: AI-native product design, AI builder (Claude, Cursor, Lovable), GenAI UX and explainability, AI-assisted prototyping in code
+Product design: end-to-end UX/UI, information architecture, interaction design, design systems, prototyping, data visualisation, dashboards
+Research and strategy: user research, persona development, usability testing, product analytics, roadmap prioritisation, stakeholder alignment
+Domain: SaaS security posture management (SSPM), GenAI security, risk prioritisation, compliance and audit workflows, enterprise B2B
+Tools: Figma, Claude, Cursor, Lovable, Adobe Creative Suite, Balsamiq, Heap, Google Analytics, Jira, Monday, Notion
+
+EXPERIENCE
+
+Founder and Product Design Contractor
+SJY Design
+Tel Aviv
+September 2017 - Present
+- Independent product design and UX contracting: end-to-end flows, information architecture and high-fidelity prototypes for web and mobile products.
+- Currently available for contract and full-time senior product design roles in cybersecurity, SaaS and AI products.
+
+Lead Product Designer, SaaS and GenAI
+Check Point Software Technologies
+Tel Aviv
+October 2023 - November 2025
+- Led end-to-end design of Harmony SaaS and GenAI Protect, from IA through final UI, after Check Point acquired Atmosec; both shipped to market, reaching 50k+ enterprise users.
+- Owned GenAI Protect end to end, covering multi-org structures, workforce personas, detection and explainability flows; shipped to market with strong internal and customer feedback.
+- Migrated the acquired product into Check Point's enterprise design system, resolving MUI and custom component conflicts and establishing patterns other teams built on.
+- Partnered with around 10 PMs across Atmosec and Check Point, and multiple frontend teams; ran persona feedback loops with IT Security, DevOps, CISO and Compliance users.
+- The acquired Atmosec product scored 78% in Check Point's internal usability testing, very high on their scale; contributed to AI Firewall, SD-WAN, Copilot AI and enterprise reporting.
+
+Product Designer (sole designer, 0 to 1 to acquisition)
+Atmosec
+Tel Aviv
+March 2022 - October 2023
+- Sole product designer for a B2B cloud and SaaS security startup, taking the product from MVP to acquisition by Check Point.
+- Partnered directly with C-suite and shareholders to align product vision, roadmap and design execution with business goals.
+- Built the design system from the ground up and restructured the console IA around risk prioritisation and four core personas.
+- Shipped onboarding, global search, integration manager, KB finder, permissions (SAML), dashboard widgets and table upgrades.
+- Worked as a hybrid designer and PM: defined requirements, prioritised the roadmap and ran cross-functional validation sprints.
+
+Creative Director
+Touchpoint Digital
+October 2021 - March 2022
+- Owned creative direction for a performance marketing agency, leading teams launching websites, landing pages and campaigns for high-profile brands.
+- Built scalable creative systems and templates aligned with media, analytics and conversion goals.
+
+Creative Lead
+Organic Media Solutions
+February 2021 - October 2021
+- Directed creative and product design for a gamified engagement app, leading gamification features and UI components.
+
+Co-Founder and CXO
+E-GODDS
+September 2017 - September 2019
+- Led strategy and execution for an esports affiliate and odds platform; drove data-led acquisition, retention and partnerships.
+
+Account Manager
+SB Tech
+October 2015 - September 2017
+- Ran A/B testing across creatives, messaging and landing pages to lift conversion and reduce acquisition cost.
+
+UX Intern
+William Hill Online
+February 2012 - July 2012
+- Supported UX architects with sketches, wireframes and prototypes; refined user journeys using usability principles.
+
+SELECTED WORK
+- Atmosec: MVP to acquisition. Restructured a flat, data-heavy console into a risk-first platform for four personas.
+- Check Point Harmony SaaS and GenAI Protect: startup to enterprise transition inside the Infinity Portal.
+- Klaros (EDR concept): IA and interaction model for AI-native, zero-trust endpoint security with explainable trust states.
+- Case studies: https://saulyarm.com
