@@ -25,6 +25,15 @@
       requestAnimationFrame(step);
     });
   }
+  // experience timeline reveal
+  const xp = document.querySelector('.xpwrap');
+  if (xp) {
+    const rm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const xgo = () => xp.classList.add('go');
+    if (!rm) xp.classList.add('js-anim');
+    if (rm || !('IntersectionObserver' in window)) xgo();
+    else { const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { xgo(); io.disconnect(); } }, { threshold: 0.3 }); io.observe(xp); setTimeout(xgo, 9000); }
+  }
   // back to top button
   const top = document.querySelector('.totop');
   if (top) { const t = () => top.classList.toggle('on', window.scrollY > 800); window.addEventListener('scroll', t, { passive: true }); t(); }
